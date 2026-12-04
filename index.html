@@ -19,10 +19,10 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Echipament de hiking pe fundal deschis: rucsac, frontală, cană, bețe pliate, busolă și spork">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
-  <link rel="stylesheet" href="css/style.css?v=2026112401">
+  <link rel="preload" href="fonts/archivo-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" type="image/avif" imagesrcset="images/hero-480.avif 480w, images/hero-800.avif 800w, images/hero-1100.avif 1100w, images/hero-1408.avif 1408w" imagesizes="(min-width: 1280px) 700px, (min-width: 900px) 56vw, calc(100vw - 32px)" fetchpriority="high">
+  <link rel="stylesheet" href="css/style.css?v=2026120401">
 </head>
 <body data-page="home">
   <a class="skip-link" href="#main">Sari la conținut</a>
@@ -46,7 +46,11 @@
         </div>
         <div class="hero-media">
           <!-- Prima poză vizibilă: fără loading="lazy" -->
-          <img src="images/hero.jpg" alt="Rucsac portocaliu pe o piatră, lângă bețe de trekking, o frontală și o cană, pe o pajiște cu munți în spate" width="1408" height="768" fetchpriority="high">
+          <picture>
+            <source type="image/avif" srcset="images/hero-480.avif 480w, images/hero-800.avif 800w, images/hero-1100.avif 1100w, images/hero-1408.avif 1408w" sizes="(min-width: 1280px) 700px, (min-width: 900px) 56vw, calc(100vw - 32px)">
+            <source type="image/webp" srcset="images/hero-480.webp 480w, images/hero-800.webp 800w, images/hero-1100.webp 1100w, images/hero-1408.webp 1408w" sizes="(min-width: 1280px) 700px, (min-width: 900px) 56vw, calc(100vw - 32px)">
+            <img src="images/hero.jpg" alt="Rucsac portocaliu pe o piatră, lângă bețe de trekking, o frontală și o cană, pe o pajiște cu munți în spate" width="1408" height="768" fetchpriority="high" decoding="async">
+          </picture>
         </div>
       </div>
     </section>

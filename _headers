@@ -7,6 +7,10 @@
 /images/*
   Cache-Control: public, max-age=604800
 
+# Fonturile nu se schimbă niciodată (numele conțin greutatea și setul de litere): un an.
+/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+
 # CSS și JS: păstrate un an și marcate „immutable” (nu se mai verifică).
 # E sigur pentru că paginile le încarcă cu ?v=... : la fiecare schimbare
 # mărim numărul, deci adresa e alta și browserul descarcă fișierul nou.
