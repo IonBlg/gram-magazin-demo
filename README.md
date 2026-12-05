@@ -23,7 +23,11 @@ Proiect realizat de Ion Beșleaga.
 
 ## Tehnologii
 
-HTML, CSS și JavaScript **vanilla** — fără framework-uri, fără npm, fără pas de build. Fonturi: Archivo, IBM Plex Sans și IBM Plex Mono (Google Fonts).
+HTML, CSS și JavaScript **vanilla** — fără framework-uri, fără npm, fără pas de build. Fonturi: Archivo, IBM Plex Sans și IBM Plex Mono, găzduite local în `fonts/` (`font-display: swap`).
+
+## Performanță
+
+**PageSpeed Insights** (online, 5 decembrie 2026, Lighthouse 13.6, mediana din 3 rulări): telefon **100** / 100 / 100 / 100 (performanță / accesibilitate / bune practici / SEO), calculator **100** / 100 / 100 / 100. Pe telefon: FCP 0,9 s, LCP 1,4–1,5 s, TBT 0 ms, CLS 0.
 
 ## Structura
 
